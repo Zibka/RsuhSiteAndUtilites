@@ -6,7 +6,7 @@ Telegram-бот и мини-приложение для поиска свобо�
 
 Понадобятся Node.js LTS с npm, аккаунт Cloudflare и собственный бот, созданный через @BotFather.
 
-1. В терминале открой папку с этим README. В wrangler.jsonc укажи имя своего Worker в поле name.
+1. В терминале откройте папку с этим README. В wrangler.jsonc укажи имя своего Worker в поле name.
 2. Выполни команды для входа в Cloudflare и публикации.
 
    ~~~powershell
@@ -14,14 +14,14 @@ Telegram-бот и мини-приложение для поиска свобо�
    npx.cmd wrangler@4 deploy
    ~~~
 
-3. Добавь секреты. Для BOT_TOKEN введи токен от BotFather. Для WEBHOOK_SECRET используй случайную строку длиной 32–256 символов из латинских букв, цифр, дефисов и подчёркиваний. Сохрани значение для следующего шага.
+3. Добавьте секреты в клауде. Для BOT_TOKEN введите токен от BotFather. Для WEBHOOK_SECRET используйте случайную строку длиной 32–256 символов из латинских букв, цифр, дефисов и подчёркиваний. Сохраните значение для следующего шага(и впринципе!).
 
    ~~~powershell
    npx.cmd wrangler@4 secret put BOT_TOKEN
    npx.cmd wrangler@4 secret put WEBHOOK_SECRET
    ~~~
 
-4. В Windows запусти скрипт подключения. По запросу введи HTTPS-адрес Worker с окончанием workers.dev, токен и тот же WEBHOOK_SECRET.
+4. В Windows запустите скрипт подключения. По запросу введи HTTPS-адрес Worker с окончанием workers.dev, токен и тот же WEBHOOK_SECRET.
 
    ~~~powershell
    powershell -NoProfile -ExecutionPolicy Bypass -File .\connect.ps1
